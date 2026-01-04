@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/online-bookstore/static/css/main.3982bb5f.css",
+    "main.js": "/online-bookstore/static/js/main.3c974446.js",
+    "index.html": "/online-bookstore/index.html",
+    "main.3982bb5f.css.map": "/online-bookstore/static/css/main.3982bb5f.css.map",
+    "main.3c974446.js.map": "/online-bookstore/static/js/main.3c974446.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3982bb5f.css",
+    "static/js/main.3c974446.js"
+  ]
+}
